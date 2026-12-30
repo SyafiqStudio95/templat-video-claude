@@ -1,0 +1,261 @@
+{
+ "_nota": "Contoh rujukan sahaja (produk rekaan: Botol Sejuk). Masa [klip, saat] merujuk masa dalam klip asal; nombor biasa = masa filem.",
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c2",
+    "in": 3.0,
+    "out": 3.7
+   },
+   {
+    "src": "c1",
+    "in": 20.0,
+    "out": 20.7
+   },
+   {
+    "src": "c2",
+    "in": 8.0,
+    "out": 8.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "SIAPA KATA",
+    "style": "kicker",
+    "y": 600,
+    "in": 0.05,
+    "out": 1.0
+   },
+   {
+    "text": "air sejuk mesti",
+    "style": "question",
+    "y": 680,
+    "in": 0.12,
+    "out": 1.0
+   },
+   {
+    "text": "ada ais?",
+    "style": "slam",
+    "y": 560,
+    "in": 1.02,
+    "out": 2.1
+   }
+  ]
+ },
+ "tail": {
+  "src": "c2",
+  "in": 12.0,
+  "dur": 2.4
+ },
+ "overlays": [
+  {
+   "mode": "pip",
+   "side": "right",
+   "src": "c2",
+   "in": 5.0,
+   "dur": 3.0,
+   "at": [
+    "c1",
+    13.4
+   ],
+   "tag": "Tahan lama!"
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 9.0,
+   "dur": 3.0,
+   "at": [
+    "c1",
+    22.0
+   ]
+  },
+  {
+   "mode": "image",
+   "image": "assets/images/masalah.jpg",
+   "dur": 2.0,
+   "at": [
+    "c1",
+    6.0
+   ],
+   "tag": "Cepat panas"
+  }
+ ],
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    2.3
+   ],
+   "out": [
+    "c1",
+    5.6
+   ],
+   "kicker": "Botol air",
+   "title": "Botol Sejuk",
+   "sub": "ringan dan tahan lama",
+   "y": 330
+  },
+  {
+   "id": "saiz",
+   "kind": "feature",
+   "in": [
+    "c1",
+    9.0
+   ],
+   "out": [
+    "c1",
+    12.0
+   ],
+   "image": "assets/images/botol.jpg",
+   "pos": "50% 60%",
+   "stat": "500 ml",
+   "statSize": 118,
+   "label": "muat dalam beg"
+  },
+  {
+   "id": "masalah",
+   "kind": "photo",
+   "in": [
+    "c1",
+    6.0
+   ],
+   "out": [
+    "c1",
+    8.0
+   ],
+   "image": "assets/images/masalah.jpg",
+   "pos": "50% 50%",
+   "tag": "Cepat panas"
+  },
+  {
+   "id": "cara",
+   "kind": "chapter",
+   "in": [
+    "c1",
+    14.0
+   ],
+   "out": [
+    "c1",
+    20.0
+   ],
+   "num": "1",
+   "name": "Cara guna",
+   "tag": "mudah",
+   "nodes": [
+    {
+     "at": [
+      "c1",
+      15.0
+     ],
+     "label": "Isi",
+     "sub": "air"
+    },
+    {
+     "at": [
+      "c1",
+      18.0
+     ],
+     "label": "Tutup",
+     "sub": "rapat"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "kind": "trilogy",
+   "in": [
+    "c1",
+    24.0
+   ],
+   "out": [
+    "c1",
+    28.0
+   ],
+   "head": "Tiga warna",
+   "items": [
+    {
+     "at": [
+      "c1",
+      24.5
+     ],
+     "num": "A",
+     "label": "Biru"
+    },
+    {
+     "at": [
+      "c1",
+      25.5
+     ],
+     "num": "B",
+     "label": "Hijau"
+    },
+    {
+     "at": [
+      "c1",
+      26.5
+     ],
+     "num": "C",
+     "label": "Putih"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    30.0
+   ],
+   "buttonAt": [
+    "c1",
+    31.0
+   ],
+   "pulseAt": [
+    "c1",
+    32.0
+   ],
+   "kicker": "Dapatkan sekarang",
+   "title": "Botol Sejuk",
+   "by": "pilih warna anda",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.28
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.02,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    13.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.33
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    2.3
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  }
+ ]
+}

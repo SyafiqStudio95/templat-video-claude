@@ -1,0 +1,15 @@
+assets/video/
+preview/media/
+renders/
+snapshots/
+grading/*.png
+.hyperframes/
+node_modules/
+preview/film/assets/video/
+.media/
+grading/teal-amber.cube
+grading/*.jpg
+transcript/audio/
+*.log
+__pycache__/
+*.pyc
